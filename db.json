@@ -1,0 +1,8 @@
+{
+  "laptops": [
+    { "id": 1, "name": "Dell XPS 13","type":"HP","image": "laptop1.jpg", "description": "A powerful ultrabook." },
+    { "id": 2, "name": "MacBook Pro","type":"MacBook","image": "laptop2.jpg", "description": "Apple's premium laptop." },
+    { "id": 3, "name": "Lenovo ThinkPad","type":"Lenovo","image": "laptop3.jpg", "description": "A business-class laptop." },
+    { "id": 4, "name": "HP P14","type":"HP", "image": "laptop4.jpg", "description": "A business-class laptop with 14 pixel." }
+  ]
+}

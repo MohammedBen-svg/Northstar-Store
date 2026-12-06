@@ -1,8 +1,14 @@
+import mockReact from 'react';
 import { render, screen } from '@testing-library/react';
-import App from './App';
+import Home from './ComputerStore/Home';
+import { CartProvider } from './ComputerStore/CartContext';
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+jest.mock('react-router-dom', () => ({
+  Link: ({ to, children, ...props }) => mockReact.createElement('a', { href: to, ...props }, children),
+}), { virtual: true });
+
+test('renders the Northstar laptop collection', () => {
+  render(<CartProvider><Home /></CartProvider>);
+  expect(screen.getByRole('heading', { name: /find your next great machine/i })).toBeInTheDocument();
+  expect(screen.getByRole('searchbox', { name: /search laptops/i })).toBeInTheDocument();
 });

@@ -1,0 +1,10 @@
+import { Link } from "react-router-dom";
+
+export default function AboutPage() {
+  return <main id="top" className="about-page">
+    <section className="about-hero"><p className="eyebrow">A SMALL NOTE FROM US</p><h1>Technology should<br />make room for <em>life.</em></h1><p>Northstar is an independent laptop shop built around one simple idea: choosing a computer can feel human.</p><a className="primary-link" href="#our-promise">What we believe <span>↓</span></a><div className="about-visual"><div className="about-sun" /><span>BUY LESS<br />BETTER</span><strong>Keep the good<br /><em>things close.</em></strong></div></section>
+    <section className="about-story"><p className="eyebrow">WHY NORTHSTAR EXISTS</p><h2>Too many tabs.<br /><em>Too much noise.</em></h2><div><p>We started Northstar after watching good people lose whole evenings to comparison charts and contradictory advice. A laptop is personal. It should fit your days, not just your desk.</p><p>So we made a smaller collection. We explain who each machine is for, who it isn't for, and the details that matter once the box is open. No endless options, no spec-sheet theatre.</p></div></section>
+    <section className="promise-section" id="our-promise"><p className="eyebrow">OUR PROMISE, IN THREE PARTS</p><div className="promise-grid"><article><span>01</span><h3>Fewer, better picks.</h3><p>Every computer earns its place. We look for thoughtful design, lasting usefulness and a good fit for real life.</p></article><article><span>02</span><h3>Clear over clever.</h3><p>Honest language, useful comparisons and no pressure. The right answer might even be to keep the laptop you have.</p></article><article><span>03</span><h3>Care that continues.</h3><p>Useful setup notes, a generous return window and actual people ready to help when you need a hand.</p></article></div></section>
+    <section className="about-cta"><p className="eyebrow">TAKE A LOOK AROUND</p><h2>A little less searching.<br /><em>A little more finding.</em></h2><Link className="primary-link" to="/">Shop the collection <span>→</span></Link></section>
+  </main>;
+}
